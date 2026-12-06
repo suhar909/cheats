@@ -1,5 +1,6 @@
-name: Build CS 1.6 Cheat
-
+- name: Build
+  run: |
+    msbuild CS16Ext.sln /p:Configuration=Release /p:Platform=x86
 on:
   push:
     branches: [ main ]
